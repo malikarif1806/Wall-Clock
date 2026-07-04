@@ -1,0 +1,168 @@
+body{
+    margin:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background-image: url("background\ image.jpg");
+    background-size: cover;
+}
+
+.clock{
+    width:350px;
+    height:350px;
+    border-radius:50%;
+    position:relative;
+
+       background-image:
+    linear-gradient(
+        rgba(0,0,0,0.8),
+        rgba(0,0,0,0.8)
+    ),
+    url("background.jpg");
+
+    background-size: cover;
+    border: 3px solid black;
+box-shadow:
+0 0 10px #FF073A,
+0 0 20px #FF073A,
+0 0 40px #FF073A,
+0 0 80px #FF073A;
+}
+
+.number{
+    position:absolute;
+    font-size:30px;
+    font-weight:bold;
+
+     color:#FF073A;
+    text-shadow:
+    0 0 5px #FF073A,
+    0 0 10px #FF073A,
+    0 0 20px #FF073A;
+}
+
+.n12{
+    top:10px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+.n3{
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+.n6{
+    bottom:10px;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+.n9{
+    left:15px;
+    top:50%;
+    transform:translateY(-50%);
+}
+
+.mark{
+    width:4px;
+    height:15px;
+    background:red;
+
+    position:absolute;
+    left:50%;
+    top:5px;
+
+    transform-origin:center 170px;
+}
+
+.hour,
+.minute,
+.second{
+    position:absolute;
+    left:50%;
+    bottom:50%;
+    transform-origin:bottom center;
+}
+
+.hour{
+    width:8px;
+    height:80px;
+    background:white;
+    margin-left:-4px;
+}
+
+.minute{
+    width:5px;
+    height:110px;
+    background:white;
+    margin-left:-2.5px;
+}
+
+.second{
+    width:2px;
+    height:130px;
+    background: red;
+    margin-left:-1px;
+}
+
+.center{
+    width:15px;
+    height:15px;
+    background:black;
+    border-radius:50%;
+
+    position:absolute;
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+}
+
+.second::after{
+    content: "";
+    width: 10px;
+    height: 10px;
+    background: #FF073A;
+    border-radius: 50%;
+
+    position: absolute;
+    top: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    box-shadow: 0 0 8px #FF073A;
+}
+
+.hour::after{
+    content: "";
+    width: 10px;
+    height: 10px;
+    background:white;
+    border-radius: 50%;
+
+    position: absolute;
+    top: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    box-shadow: 0 0 8px #FF073A;
+}
+
+.minute::after{
+    content: "";
+    width: 10px;
+    height: 10px;
+    background:white;
+    border-radius: 50%;
+
+    position: absolute;
+    top: -5px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    box-shadow: 0 0 8px #FF073A;
+}
+
